@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<yml_catalog>
+  <shop>
+    <categories>
+      <category id="5">Пакування</category>
+    </categories>
+    <offers>
+      <offer id="ABC-01" available="true" selling_type="r">
+        <price>12.90</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>5</categoryId>
+        <name>Крафтовий пакет</name>
+        <vendorCode>ABC-01</vendorCode>
+        <description>Розмір 20 × 30 см, без ручок.</description>
+        <quantity_in_stock>40</quantity_in_stock>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>

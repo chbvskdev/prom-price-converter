@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<yml_catalog>
+  <shop>
+    <categories>
+      <category id="10">Канцелярія</category>
+      <category id="20">Зберігання</category>
+    </categories>
+    <offers>
+      <offer id="7001" available="true" selling_type="r">
+        <price>129.50</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>10</categoryId>
+        <name>Блокнот А5</name>
+        <name_ua>Блокнот А5</name_ua>
+        <vendor>Paper &amp; Ink</vendor>
+        <vendorCode>00042</vendorCode>
+        <description>80 листов; бумага в клетку.</description>
+        <description_ua>80 аркушів; папір у клітинку.</description_ua>
+        <quantity_in_stock>12</quantity_in_stock>
+      </offer>
+      <offer id="7002" available="false" selling_type="r">
+        <price>18.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>10</categoryId>
+        <name>Ручка синяя</name>
+        <name_ua>Ручка синя</name_ua>
+        <vendor>Paper &amp; Ink</vendor>
+        <vendorCode>PEN-7</vendorCode>
+        <description>Синий стержень, 0.7 мм.</description>
+        <description_ua>Синій стрижень, 0.7 мм.</description_ua>
+        <quantity_in_stock>0</quantity_in_stock>
+      </offer>
+      <offer id="7003" available="true" selling_type="r">
+        <price>205.90</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>20</categoryId>
+        <name>Коробка для документов</name>
+        <name_ua>Коробка для документів</name_ua>
+        <vendorCode>BOX/03</vendorCode>
+        <description>Для листов А4.</description>
+        <description_ua>Для аркушів А4.</description_ua>
+        <quantity_in_stock>3</quantity_in_stock>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>

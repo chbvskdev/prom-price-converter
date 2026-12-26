@@ -1,0 +1,9 @@
+{
+  "sku": "Артикул",
+  "name": "Назва",
+  "description": "Опис",
+  "price": "Ціна",
+  "stock": "Залишок",
+  "category_id": "Код групи",
+  "category": "Група"
+}

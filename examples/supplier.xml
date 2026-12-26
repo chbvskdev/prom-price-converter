@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog>
+  <product id="7001" sku="00042">
+    <name>Блокнот А5</name>
+    <description>80 листов; бумага в клетку.</description>
+    <name_ua>Блокнот А5</name_ua>
+    <description_ua>80 аркушів; папір у клітинку.</description_ua>
+    <price>129.50</price><currency>UAH</currency><stock>12</stock>
+    <category_id>10</category_id><category>Канцелярія</category>
+    <vendor>Paper &amp; Ink</vendor>
+  </product>
+  <product id="7002" sku="PEN-7">
+    <name>Ручка синяя</name>
+    <description>Синий стержень, 0.7 мм.</description>
+    <name_ua>Ручка синя</name_ua>
+    <description_ua>Синій стрижень, 0.7 мм.</description_ua>
+    <price>18</price><currency>UAH</currency><stock>0</stock>
+    <category_id>10</category_id><category>Канцелярія</category>
+    <vendor>Paper &amp; Ink</vendor>
+  </product>
+  <product id="7003" sku="BOX/03">
+    <name>Коробка для документов</name>
+    <description>Для листов А4.</description>
+    <name_ua>Коробка для документів</name_ua>
+    <description_ua>Для аркушів А4.</description_ua>
+    <price>205.9</price><currency>UAH</currency><stock>3</stock>
+    <category_id>20</category_id><category>Зберігання</category>
+  </product>
+</catalog>
